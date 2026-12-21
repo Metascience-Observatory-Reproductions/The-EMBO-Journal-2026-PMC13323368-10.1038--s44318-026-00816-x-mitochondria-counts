@@ -1,0 +1,6 @@
+panel,group,file_n,file_mean,file_sd,published_mean_read,published_sd_low_read,published_sd_high_read,max_abs_diff,tolerance,agrees
+EV2H,0 hpi,36,0.8908,0.0954,0.891,0.795,0.985,0.0012,0.01,yes
+EV2H,2 hpi,36,0.8710,0.0627,0.87,0.808,0.933,0.0010,0.01,yes
+EV2H,6 hpi,36,0.8539,0.0705,0.854,0.782,0.922,0.0024,0.01,yes
+EV2H,8 hpi,36,0.2908,0.1105,0.289,0.18,0.399,0.0023,0.01,yes
+EV2H,24 hpi,36,0.2503,0.0945,0.25,0.155,0.342,0.0028,0.01,yes
