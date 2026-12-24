@@ -4,7 +4,7 @@
 
 - 34 of the 36 per-cell "total" mitochondria counts in the 0 hpi group of the source-data file `Figure EV2H  Normal mito.xls` (Sheet1, cells C2:C37) equal `floor(np.random.normal(20, 5))` after `np.random.seed(42)` in NumPy, stream positions 1-35 in order.
 - The Figure EV2 legend presents these as counts "from TEM images" of SARS-CoV-2-infected Vero E6 cells, "pooling data from the three replicates". The paper does not say any values were simulated or generated.
-- The file is the data plotted in Fig. EV2H: the mean ± SD of all five groups in the published panel agree with the file's `normal/total` column to within ±0.01, and Dunnett's test on the file's 36 rows per group gives the printed p = 0.7463 (2 hpi) and p = 0.2322 (6 hpi).
+- The file is the data plotted in Fig. EV2H: the mean ± SD of all five groups in the published panel agree with the file's `normal/total` column to within ±0.01, and Dunnett's test on the file's 36 rows per group gives p = 0.7462 (2 hpi) and p = 0.2323 (6 hpi), within 0.0001 of the printed 0.7463 and 0.2322.
 - Two 0 hpi totals do not reproduce: sheet row 14 (11; the draw gives 10) and the last row, 37 (16; the next draw gives 21). The 24 hpi totals repeat with a period of six rows.
 
 ## Paper
@@ -134,7 +134,7 @@ Fig. EV2H of Zheng et al. 2026 (CC BY 4.0), with the source data values drawn on
 
 1. `normal/total` equals `normal / total` in 180 of 180 rows.
 2. Fig. EV2H's mean ± SD bars agree with the file in 5 of 5 groups (table above).
-3. Dunnett's test on all 36 rows per group gives the printed p-values for 2 and 6 hpi (to scipy's integration accuracy) and p < 0.0001 for 8 and 24 hpi; one-way ANOVA F = 500.6.
+3. Dunnett's test on all 36 rows per group gives p-values for 2 and 6 hpi within 0.0001 of the printed ones and p < 0.0001 for 8 and 24 hpi; one-way ANOVA F = 500.6.
 4. Leaving out the two 0 hpi rows that do not reproduce changes those p-values to 0.8121 and 0.2876.
 5. The 0 hpi totals range from 11 to 29 (mean 18.44, SD 4.67). Sheet rows 14 and 15 (C13 and C14) are identical: total 11, normal 10, ratio 0.9091.
 6. In the 0 hpi group `normal` equals `total` in 8 of 36 cells; `normal` never exceeds `total` in any group.
